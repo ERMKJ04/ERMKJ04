@@ -1,4 +1,4 @@
-# Hi 👋, I'm Malegave Khandu
+# Hi 👋, I'm Malegave Khandu Jaypal
 
 🎓 Third Year Electronics and Telecommunication Engineering Student at JSPM University Pune.
 
